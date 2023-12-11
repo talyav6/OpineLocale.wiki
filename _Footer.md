@@ -1,0 +1,3 @@
+### ## Introduction
+
+Opine Locale aims to create a specialized website for customer reviews, focusing specifically on local businesses. This platform not only facilitates authentic customer feedback but also includes a feature to identify and filter troll comments using classification algorithms. This feature is added to ensure the reliability and integrity of the reviews made by users. Opine Locale was created with a deep knowledge of online trends, offering a user-friendly platform that combines useful features with tools for analyzing data.
