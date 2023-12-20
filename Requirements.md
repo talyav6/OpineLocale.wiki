@@ -1,6 +1,14 @@
 ## Priority of Requirements
 
 ### High Priority
+* Users/businesses should be able to create and edit their profiles.
+* Users should be able to search and browse businesses.
+* Users should be able to leave reviews on a business page.
+* Users should be able to see their previous reviews.
+* Businesses should be able to see reviews left on their business public page.
+* Businesses should be able to report spam reviews on their business page.
+* Admin should be able to filter and sort reviews.
+* Admin should be able to delete reviews marked as spam by the business pages.
 * Implementing and Testing the Decision Tree Algorithm: Essential for accurately detecting and filtering troll comments to maintain the integrity of the reviews.
 * Review Verification System: Implementing a system to verify the authenticity of user reviews to prevent fake reviews.
 * User Interface and Experience (UI/UX) Design: Ensuring the website is user-friendly and accessible, encouraging more users to share their genuine experiences.
