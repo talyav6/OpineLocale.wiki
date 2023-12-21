@@ -16,16 +16,21 @@ Firstly, the data is split into train and test data, %70 and %30 respectively. T
  
 #MODEL COMPARISON
 First, all the models with their default settings were trained with the train data and the accuracy scores were obtained using the test data.
+
 Logistics Model Accuracy Score: %75.15
+
 <img width="271" alt="Screenshot 2023-12-21 at 15 20 06" src="https://github.com/talyav6/OpineLocale/assets/98279863/2feec3ab-2ba2-447a-b551-a05a27d88a7d">
 
 Naive Bayes Model Accuracy Score: %76.77
+
 <img width="303" alt="Screenshot 2023-12-21 at 15 21 33" src="https://github.com/talyav6/OpineLocale/assets/98279863/7b7f0a9a-54fd-4666-baed-6818b61db1f2">
 
 Decision Tree Model Accuracy Score: %84.90
+
 <img width="297" alt="Screenshot 2023-12-21 at 15 22 47" src="https://github.com/talyav6/OpineLocale/assets/98279863/7d93bf1d-f889-48b1-b584-ab2af5fae59f">
 
 Linear SVC Model Accuracy Score: % 83.51
+
 <img width="313" alt="Screenshot 2023-12-21 at 15 23 16" src="https://github.com/talyav6/OpineLocale/assets/98279863/066c5b5c-861d-4136-a3a9-781e7535b849">
 
 
@@ -39,7 +44,7 @@ For Naive Bayes, 20 different alpha values were tested starting from 0 up to 1 a
 For Decision Tree model, "gini", "entropy", "log_loss" were used as the criterion and "best", "random" values were used for the splitter. The best accuracy score achieved was %83.43 and the best parameters were {'criterion': 'log_loss', 'splitter': 'random'}
 For the Linear Svc model penalty parameters were tested for the values ["l1", "l2"] and the "loss"  parameter were tested for "hinge” and  "squared_hinge" values. The best accuracy score was achieved at %83.51 and the best parameters were {'loss': 'squared_hinge', 'penalty': 'l2'}
  
-RESULTS
+## RESULTS
 As can be seen in the graph below the best accuracy was established by the default settings of the Decision tree model which has an accuracy score of %84.90. since this is a satisfactory score this model is selected to be used in the troll detecting system for the Opine Locale site.
 <img width="687" alt="Screenshot 2023-12-21 at 15 24 14" src="https://github.com/talyav6/OpineLocale/assets/98279863/bc2e0c77-be87-4d8b-a8b4-2b614107ca8e">
 
