@@ -1,4 +1,4 @@
-##DATASET
+## DATASET
 In order to detect the troll reviews , the dataset “Tweets Dataset for Detection of Cyber-Trolls” is used from https://www.kaggle.com/datasets/dataturks/dataset-for-detection-of-cybertrolls. The dataset has 20001 items of which 20001 items have been manually labeled. The labels are divided into the following 2 categories: 1 (Cyber-Aggressive) 0 (Non-Cyber-Aggressive). 
 
 ## MODELS
