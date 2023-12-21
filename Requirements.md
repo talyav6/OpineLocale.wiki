@@ -20,6 +20,7 @@ The high and medium priority tasks below, including features like profile creati
 * Spam Review Deletion by Admin: Admins must be able to delete reviews marked as spam by businesses.
 
 ### Low Priority
+* Changing the location: Changing the location while searching for businesses or browsing on the homepage.
 * Expansion of Review Categories: Adding more categories or sectors of businesses to review as the platform grows.
 * Multilingual Support: Introducing additional language options to serve a bigger community, depending on user demand.
 * Mobile Application Development: Depending on the success and user feedback, developing a mobile app for better accessibility.
