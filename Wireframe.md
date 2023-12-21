@@ -1,4 +1,4 @@
-##SignUp
+## SignUp
 <img width="984" alt="SignUp" src="https://github.com/talyav6/OpineLocale/assets/98279863/0bb4ba08-5162-4498-b3da-ee7cea1c4391">
 ##Login
 <img width="868" alt="Login" src="https://github.com/talyav6/OpineLocale/assets/98279863/4968d73b-575e-4abe-8b43-91eee09af675">
