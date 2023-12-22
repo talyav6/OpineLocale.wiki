@@ -14,7 +14,7 @@ Four different binary classification models were taken into consideration:
 ## DATA PREPARATION
 Firstly, the data is split into train and test data, %70 and %30 respectively. The training data was transformed into a count matrix using a CountVectorizer and then transformed to a normalized tf-idf representation using a TfidfTransformer. The CountVectorizer converts a collection of text documents to a matrix of token counts, whereas the TfidfTransformer is needed to scale down the impact of tokens that occur very frequently.
  
-#MODEL COMPARISON
+## MODEL COMPARISON
 First, all the models with their default settings were trained with the train data and the accuracy scores were obtained using the test data.
 
 ### Logistics Model Accuracy Score: %75.15
